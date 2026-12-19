@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body class="theme-default">
+    <main class="app">
+        <header class="top-bar">
+            <h1>Weather App</h1>
+            <button id="unit-toggle" type="button">Switch to °F</button>
+        </header>
+
+        <form id="search-form">
+            <input type="text" id="location-input" placeholder="Enter a city (e.g. Manila, Tokyo, London)" required>
+            <button type="submit">Search</button>
+        </form>
+
+        <p id="status" class="status" aria-live="polite"></p>
+
+        <section id="weather-card" class="weather-card hidden">
+            <h2 id="city-name"></h2>
+            <p id="conditions" class="conditions"></p>
+            <p id="temp" class="temp"></p>
+            <div class="details">
+                <p>Feels like: <span id="feels-like"></span></p>
+                <p>Humidity: <span id="humidity"></span></p>
+                <p>Wind: <span id="wind"></span></p>
+            </div>
+            <p id="description" class="description"></p>
+        </section>
+
+        <footer class="attribution">
+            Weather data provided by
+            <a href="https://www.visualcrossing.com/" target="_blank" rel="noopener noreferrer">
+                Visual Crossing Weather
+            </a>
+        </footer>
+    </main>
+</body>
+
+</html>
